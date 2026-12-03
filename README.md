@@ -1,8 +1,6 @@
-# 
-
 # \# TestCollab
 
-# Acesta este un proiect de test pentru a exersa colaborarea in Git.
+# Acesta este proiectul echipei B.
 
 Linie adaugata de Elev B.
 
